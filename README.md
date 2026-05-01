@@ -6,3 +6,4 @@ A retro Windows 98-style GUI built with Python Tkinter.
 
 - Python
 - Pillow
+- Fixedsys Excelsior (be able to change font size)
