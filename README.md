@@ -1,4 +1,4 @@
-# Windows 98 GUI App
+# Windows 98 GUI 
 
 A retro Windows 98-style GUI built with Python Tkinter.
 
