@@ -1,7 +1,6 @@
 #click --> OS --> Tcl --> Tk --> mainloop (event-driven) 
  
 import tkinter as tk
-from tkinter import *
 from PIL import Image , ImageTk
 
 gray = "#D4D0C8"
